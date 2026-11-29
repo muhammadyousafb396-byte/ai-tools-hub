@@ -474,5 +474,12 @@ const TOOLS = [
     desc:"Wizstar R1 is Wizstar's in-house AI video model (#1 Product of the Day on Product Hunt, 27 Nov 2026, 269 upvotes): combine up to 9 reference images — product, character, scene — and generate 5–15-second 720p videos with native audio in 9:16 or 16:9. In Wizstar's internal tests it matched Seedance 2.0's usable-output rate for product videos, and it excels at animation and 3D content. New users get 20 free welcome credits, and eligible members get unlimited credit-free R1 generation for a benefit period; Starter is $16/mo billed annually.",
     earning:"Sell product-video ads to e-commerce sellers — turn their product photos into 5–15s showcase and lifestyle clips with Wizstar R1 and charge per video or per campaign.",
     url:"https://wizstar.com", trending:true, popularity:88,
-    img:"images/tools/wizstar-r1.jpg" }
+    img:"images/tools/wizstar-r1.jpg" },
+
+  /* 2026-11-29: overads — AI marketing agent: social, ads and outbound that run while you sleep */
+  { id:"overads", name:"overads", category:"AI Business", price:"$59/mo", tier:"paid", rating:4.6,
+    desc:"overads is an AI marketing agent (#1 Product of the Day on Product Hunt, 28 Nov 2026): it runs your social posts, paid ads and outbound outreach around the clock — you brief it in plain English, it drafts the posts, ad creatives and reports, and nothing goes out without your approval. It connects Instagram, Facebook, LinkedIn, X, Bluesky, Mastodon and Pinterest, plus Meta, Google Ads, X Ads and Snapchat, and creates visuals with Seedance 2.5, Veo 3.1 Fast, Nano Banana and Kling 4.0 Flash. Growth is $59/mo ($49/mo billed yearly), with the first month at $5.99.",
+    earning:"Sell done-for-you AI marketing to small businesses — run a client's social, ads and outbound through overads and charge a monthly retainer.",
+    url:"https://overads.io", trending:true, popularity:88,
+    img:"images/tools/overads.jpg" }
 ];
