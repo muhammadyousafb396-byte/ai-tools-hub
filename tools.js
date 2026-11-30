@@ -481,5 +481,12 @@ const TOOLS = [
     desc:"overads is an AI marketing agent (#1 Product of the Day on Product Hunt, 28 Nov 2026): it runs your social posts, paid ads and outbound outreach around the clock — you brief it in plain English, it drafts the posts, ad creatives and reports, and nothing goes out without your approval. It connects Instagram, Facebook, LinkedIn, X, Bluesky, Mastodon and Pinterest, plus Meta, Google Ads, X Ads and Snapchat, and creates visuals with Seedance 2.5, Veo 3.1 Fast, Nano Banana and Kling 4.0 Flash. Growth is $59/mo ($49/mo billed yearly), with the first month at $5.99.",
     earning:"Sell done-for-you AI marketing to small businesses — run a client's social, ads and outbound through overads and charge a monthly retainer.",
     url:"https://overads.io", trending:true, popularity:88,
-    img:"images/tools/overads.jpg" }
+    img:"images/tools/overads.jpg" },
+
+  /* 2026-11-30: Voice Cursor — speak to your computer, it handles the rest */
+  { id:"voice-cursor", name:"Voice Cursor", category:"AI Voice", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Voice Cursor is a voice interface for your computer (#1 Product of the Day on Product Hunt, 29 Nov 2026, 295 upvotes): speak and it turns your words into clean, formatted text anywhere you type — Gmail, Slack, Notion, Google Docs and Obsidian — lets you edit by voice, fills in saved details, and learns from your spelling corrections. With Action Mode, say what you want done and it works out the steps, carries them out across your connected apps and shows you the result. The free plan gives 2,000 words a week across Mac, Windows, iOS and Android; Pro is $20/mo for unlimited words, with 14 days free on download.",
+    earning:"Sell voice-dictation setups and hands-free workflows to busy professionals and creators — set up Voice Cursor so clients can write emails, docs and posts by speaking, and charge per setup or per month.",
+    url:"https://voicecursor.ai", trending:true, popularity:88,
+    img:"images/tools/voice-cursor.jpg" }
 ];
