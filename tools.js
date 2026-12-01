@@ -488,5 +488,12 @@ const TOOLS = [
     desc:"Voice Cursor is a voice interface for your computer (#1 Product of the Day on Product Hunt, 29 Nov 2026, 295 upvotes): speak and it turns your words into clean, formatted text anywhere you type — Gmail, Slack, Notion, Google Docs and Obsidian — lets you edit by voice, fills in saved details, and learns from your spelling corrections. With Action Mode, say what you want done and it works out the steps, carries them out across your connected apps and shows you the result. The free plan gives 2,000 words a week across Mac, Windows, iOS and Android; Pro is $20/mo for unlimited words, with 14 days free on download.",
     earning:"Sell voice-dictation setups and hands-free workflows to busy professionals and creators — set up Voice Cursor so clients can write emails, docs and posts by speaking, and charge per setup or per month.",
     url:"https://voicecursor.ai", trending:true, popularity:88,
-    img:"images/tools/voice-cursor.jpg" }
+    img:"images/tools/voice-cursor.jpg" },
+
+  /* 2026-12-01: Fere AI 2.0 — pick an AI agent, fund it, and it trades for you 24/7 */
+  { id:"fere-ai", name:"Fere AI", category:"AI Business", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Fere AI 2.0 is a ready-made AI trading agent platform (#1 Product of the Day on Product Hunt, 30 Nov 2026, 274 upvotes): pick an agent for US stocks, ETFs or major crypto, fund it, and it trades for you 24/7. Each agent explains its strategy in plain words, shows its full backtest, and trades from a Coinbase-secured wallet only you can withdraw from. The platform charges 0.5% per trade and 0.02% on perpetual futures, with no other fees.",
+    earning:"Sell AI trading-agent setups to investors and traders — help clients pick and fund the right Fere AI agent for their goals and risk appetite, and charge a setup fee plus ongoing management.",
+    url:"https://fereai.xyz", trending:true, popularity:88,
+    img:"images/tools/fere-ai.jpg" }
 ];
