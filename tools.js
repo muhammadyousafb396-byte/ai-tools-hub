@@ -495,5 +495,12 @@ const TOOLS = [
     desc:"Fere AI 2.0 is a ready-made AI trading agent platform (#1 Product of the Day on Product Hunt, 30 Nov 2026, 274 upvotes): pick an agent for US stocks, ETFs or major crypto, fund it, and it trades for you 24/7. Each agent explains its strategy in plain words, shows its full backtest, and trades from a Coinbase-secured wallet only you can withdraw from. The platform charges 0.5% per trade and 0.02% on perpetual futures, with no other fees.",
     earning:"Sell AI trading-agent setups to investors and traders — help clients pick and fund the right Fere AI agent for their goals and risk appetite, and charge a setup fee plus ongoing management.",
     url:"https://fereai.xyz", trending:true, popularity:88,
-    img:"images/tools/fere-ai.jpg" }
+    img:"images/tools/fere-ai.jpg" },
+
+  /* 2026-12-02: Obvious — AI software factory: agents plan, build, test and review code to your standards */
+  { id:"obvious", name:"Obvious", category:"AI Coding", price:"$199/mo", tier:"paid", rating:4.6,
+    desc:"Obvious is an AI software factory (#1 Product of the Day on Product Hunt, 1 Dec 2026, 318 upvotes): set up your own factory with your standards and playbooks, approve a codebase-researched Blueprint before any code is written, then agents prototype, build, independently review and QA every change — each change ships with proof, from recordings and test results to a risk matrix. Model-agnostic routing covers OpenAI, Anthropic, Google, Meta, DeepSeek, Moonshot, xAI and Z.ai, and plans start at $199/seat/mo with a 7-day free trial and $1,000 in Product Hunt trial credits.",
+    earning:"Sell AI software-factory setups to dev teams — configure Obvious factories, blueprints and QA gates for a client and charge a setup fee plus ongoing management.",
+    url:"https://obvious.ai", trending:true, popularity:88,
+    img:"images/tools/obvious.jpg" }
 ];
