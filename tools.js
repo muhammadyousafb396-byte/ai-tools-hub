@@ -502,5 +502,12 @@ const TOOLS = [
     desc:"Obvious is an AI software factory (#1 Product of the Day on Product Hunt, 1 Dec 2026, 318 upvotes): set up your own factory with your standards and playbooks, approve a codebase-researched Blueprint before any code is written, then agents prototype, build, independently review and QA every change — each change ships with proof, from recordings and test results to a risk matrix. Model-agnostic routing covers OpenAI, Anthropic, Google, Meta, DeepSeek, Moonshot, xAI and Z.ai, and plans start at $199/seat/mo with a 7-day free trial and $1,000 in Product Hunt trial credits.",
     earning:"Sell AI software-factory setups to dev teams — configure Obvious factories, blueprints and QA gates for a client and charge a setup fee plus ongoing management.",
     url:"https://obvious.ai", trending:true, popularity:88,
-    img:"images/tools/obvious.jpg" }
+    img:"images/tools/obvious.jpg" },
+
+  /* 2026-12-03: Wellows 2.0 — get cited in ChatGPT and Google AI, and stay cited */
+  { id:"wellows", name:"Wellows 2.0", category:"AI Business", price:"$29/mo", tier:"paid", rating:4.6,
+    desc:"Wellows 2.0 is an AI search visibility platform (#1 Product of the Day on Product Hunt, 2 Dec 2026, 348 upvotes): it tracks whether ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode cite your brand — and whether those citations stick. A SISTRIX study found 85% of the URLs ChatGPT cites change every week, so Wellows scores every cited page for stickiness, tells you the exact section-by-section edits to fix the pages worth saving, flags cannibalizing pages and missing internal links, and drafts new citation-ready pages with its KIVA writing assistant. A ranked 30-day GamePlan orders the work by impact, white-label Pitches win agency clients, and a 27-test technical audit scores your site out of 100. Plans run $29–$497/mo with a 7-day free trial and unlimited projects, prompts and seats on every plan.",
+    earning:"Sell AI-visibility (GEO) services to businesses — use Wellows to get clients cited in ChatGPT and Google AI answers, then charge a monthly retainer for tracking, fixes and outreach.",
+    url:"https://wellows.com", trending:true, popularity:88,
+    img:"images/tools/wellows.jpg" }
 ];
