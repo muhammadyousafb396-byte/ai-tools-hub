@@ -509,5 +509,12 @@ const TOOLS = [
     desc:"Wellows 2.0 is an AI search visibility platform (#1 Product of the Day on Product Hunt, 2 Dec 2026, 348 upvotes): it tracks whether ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode cite your brand — and whether those citations stick. A SISTRIX study found 85% of the URLs ChatGPT cites change every week, so Wellows scores every cited page for stickiness, tells you the exact section-by-section edits to fix the pages worth saving, flags cannibalizing pages and missing internal links, and drafts new citation-ready pages with its KIVA writing assistant. A ranked 30-day GamePlan orders the work by impact, white-label Pitches win agency clients, and a 27-test technical audit scores your site out of 100. Plans run $29–$497/mo with a 7-day free trial and unlimited projects, prompts and seats on every plan.",
     earning:"Sell AI-visibility (GEO) services to businesses — use Wellows to get clients cited in ChatGPT and Google AI answers, then charge a monthly retainer for tracking, fixes and outreach.",
     url:"https://wellows.com", trending:true, popularity:88,
-    img:"images/tools/wellows.jpg" }
+    img:"images/tools/wellows.jpg" },
+
+  /* 2026-12-04: hiCreator — turn a product link into a signed influencer campaign */
+  { id:"hicreator", name:"hiCreator", category:"AI Business", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"hiCreator is an AI agent that runs influencer campaigns end to end (#1 Product of the Day on Product Hunt, 3 Dec 2026, 431 upvotes): give it a product link or brief and it finds creators whose content and audience fit across Instagram, TikTok, YouTube and X from a 50M+ creator database, screens for fake followers, reaches out, follows up across time zones and negotiates within your budget and guidelines. Contracts are e-signed and creator payouts run in the same workspace, with no platform fee on payouts. It works on the web, as a Chrome extension, and as a Skill in Claude Code, Codex and Cursor. Pricing is credit-based — start free, pay only for results — with plans from $9/mo (Light, 300 credits).",
+    earning:"Sell done-for-you influencer campaigns to brands and e-commerce sellers — run hiCreator campaigns from brief to signed deal and charge per campaign or a monthly retainer.",
+    url:"https://hicreator.ai", trending:true, popularity:88,
+    img:"images/tools/hicreator.jpg" }
 ];
