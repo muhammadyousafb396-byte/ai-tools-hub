@@ -516,5 +516,12 @@ const TOOLS = [
     desc:"hiCreator is an AI agent that runs influencer campaigns end to end (#1 Product of the Day on Product Hunt, 3 Dec 2026, 431 upvotes): give it a product link or brief and it finds creators whose content and audience fit across Instagram, TikTok, YouTube and X from a 50M+ creator database, screens for fake followers, reaches out, follows up across time zones and negotiates within your budget and guidelines. Contracts are e-signed and creator payouts run in the same workspace, with no platform fee on payouts. It works on the web, as a Chrome extension, and as a Skill in Claude Code, Codex and Cursor. Pricing is credit-based — start free, pay only for results — with plans from $9/mo (Light, 300 credits).",
     earning:"Sell done-for-you influencer campaigns to brands and e-commerce sellers — run hiCreator campaigns from brief to signed deal and charge per campaign or a monthly retainer.",
     url:"https://hicreator.ai", trending:true, popularity:88,
-    img:"images/tools/hicreator.jpg" }
+    img:"images/tools/hicreator.jpg" },
+
+  /* 2026-12-05: SoduWork — AI does the work, people keep the final say */
+  { id:"soduwork", name:"SoduWork", category:"AI Business", price:"Free", tier:"free", rating:4.6,
+    desc:"SoduWork is a free, open-source workspace where AI does the work and people keep the final say (#1 Product of the Day on Product Hunt, 4 Dec 2026): assign a task to AI like a teammate — write the goal and acceptance criteria, and agents plan, execute and show their work as a structured deliverable (a document, spreadsheet or task list), pausing for your review at each checkpoint. Every deliverable carries its evidence — what ran, what was checked, what you signed off — you can toggle 37+ work skills into any chat and plug in the AI agents and models you already use. It is MIT-licensed and self-hosted, so your data stays in your own environment, and it is now in public beta.",
+    earning:"Sell AI-workspace setups to small teams and agencies — self-host SoduWork, configure goals, checkpoints and review workflows for a client, and charge a setup fee plus ongoing management.",
+    url:"https://soduwork.ai", trending:true, popularity:88,
+    img:"images/tools/soduwork.jpg" }
 ];
