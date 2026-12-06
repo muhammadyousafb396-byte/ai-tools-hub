@@ -523,5 +523,11 @@ const TOOLS = [
     desc:"SoduWork is a free, open-source workspace where AI does the work and people keep the final say (#1 Product of the Day on Product Hunt, 4 Dec 2026): assign a task to AI like a teammate — write the goal and acceptance criteria, and agents plan, execute and show their work as a structured deliverable (a document, spreadsheet or task list), pausing for your review at each checkpoint. Every deliverable carries its evidence — what ran, what was checked, what you signed off — you can toggle 37+ work skills into any chat and plug in the AI agents and models you already use. It is MIT-licensed and self-hosted, so your data stays in your own environment, and it is now in public beta.",
     earning:"Sell AI-workspace setups to small teams and agencies — self-host SoduWork, configure goals, checkpoints and review workflows for a client, and charge a setup fee plus ongoing management.",
     url:"https://soduwork.ai", trending:true, popularity:88,
-    img:"images/tools/soduwork.jpg" }
+    img:"images/tools/soduwork.jpg" },
+  /* 2026-12-06: Clipjack — turn GTA VI streams into clips people replay */
+  { id:"clipjack", name:"Clipjack", category:"AI Video", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Clipjack turns GTA VI streams into clips people replay (#1 Product of the Day on Product Hunt, 5 Dec 2026): paste a Twitch, Kick or YouTube link or drop a recording, and it finds the moments worth posting and cuts them into vertical, captioned clips for TikTok, Shorts and Reels in minutes — each moment judged like an editor would. Connect your channel and it runs after every stream, so the best moments no longer die in a six-hour VOD. Built for streamers growing a channel and for clippers paid per view on Whop and clip pages. Your first project is free.",
+    earning:"Earn as a GTA VI clipper — run Clipjack on long streams, post the vertical captioned clips to TikTok, Shorts and Reels, and get paid per view on Whop clip campaigns or sell clipping services to streamers.",
+    url:"https://clipjack.gg", trending:true, popularity:88,
+    img:"images/tools/clipjack.jpg" }
 ];
