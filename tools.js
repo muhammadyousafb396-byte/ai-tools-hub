@@ -529,5 +529,11 @@ const TOOLS = [
     desc:"Clipjack turns GTA VI streams into clips people replay (#1 Product of the Day on Product Hunt, 5 Dec 2026): paste a Twitch, Kick or YouTube link or drop a recording, and it finds the moments worth posting and cuts them into vertical, captioned clips for TikTok, Shorts and Reels in minutes — each moment judged like an editor would. Connect your channel and it runs after every stream, so the best moments no longer die in a six-hour VOD. Built for streamers growing a channel and for clippers paid per view on Whop and clip pages. Your first project is free.",
     earning:"Earn as a GTA VI clipper — run Clipjack on long streams, post the vertical captioned clips to TikTok, Shorts and Reels, and get paid per view on Whop clip campaigns or sell clipping services to streamers.",
     url:"https://clipjack.gg", trending:true, popularity:88,
-    img:"images/tools/clipjack.jpg" }
+    img:"images/tools/clipjack.jpg" },
+  /* 2026-12-07: Mira — the agent workspace for builders who can't stop shipping */
+  { id:"mira", name:"Mira", category:"AI Coding", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Mira (formerly Mirasim, renamed 2 Dec 2026) is a multiplayer AI agent workspace trending on Product Hunt on 6 Dec 2026: you, your team and Mira Bot steer Claude Code, Codex and more in one shared space, handing work to bot teammates in chat instead of juggling ten tabs. The free plan runs on your own computer with your own accounts or API keys — agent workspace with 11 built-in agents, desktop, phone and iPad in sync, and a team space for up to 3 people, with no added fees. Personal Plus and Space Plus are $19/mo, adding live data from 35 platforms, more people and cloud spaces that keep running with your laptop closed.",
+    earning:"Ship client software faster as a solo builder or small dev team — run several coding agents in parallel in Mira, take on more freelance projects, and charge for the finished product, not the hours.",
+    url:"https://mira.pro", trending:true, popularity:88,
+    img:"images/tools/mira.jpg" }
 ];
