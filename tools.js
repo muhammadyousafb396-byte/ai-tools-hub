@@ -535,5 +535,29 @@ const TOOLS = [
     desc:"Mira (formerly Mirasim, renamed 2 Dec 2026) is a multiplayer AI agent workspace trending on Product Hunt on 6 Dec 2026: you, your team and Mira Bot steer Claude Code, Codex and more in one shared space, handing work to bot teammates in chat instead of juggling ten tabs. The free plan runs on your own computer with your own accounts or API keys — agent workspace with 11 built-in agents, desktop, phone and iPad in sync, and a team space for up to 3 people, with no added fees. Personal Plus and Space Plus are $19/mo, adding live data from 35 platforms, more people and cloud spaces that keep running with your laptop closed.",
     earning:"Ship client software faster as a solo builder or small dev team — run several coding agents in parallel in Mira, take on more freelance projects, and charge for the finished product, not the hours.",
     url:"https://mira.pro", trending:true, popularity:88,
-    img:"images/tools/mira.jpg" }
+    img:"images/tools/mira.jpg" },
+  /* 2026-12-07: NotebookLM — Google's AI research notebook */
+  { id:"notebooklm", name:"NotebookLM", category:"AI Business", price:"Freemium", tier:"freemium", rating:4.7,
+    desc:"Google's AI research notebook: upload PDFs, docs, websites and videos, and NotebookLM answers questions grounded in your own sources with citations, builds study guides and timelines, and can turn your material into a two-host Audio Overview podcast. The core tool is free with a Google account; NotebookLM Plus with higher limits comes with Google AI Pro and Ultra plans.",
+    earning:"Sell research packs and audio briefings to busy professionals — load a client's reports and market documents into NotebookLM and deliver cited summaries and podcast-style briefings on retainer.",
+    url:"https://notebooklm.google.com", trending:true, popularity:90,
+    img:"images/tools/notebooklm.jpg" },
+  /* 2026-12-07: DeepSeek — open-weight AI models from DeepSeek */
+  { id:"deepseek", name:"DeepSeek", category:"AI Writing", price:"Free", tier:"free", rating:4.6,
+    desc:"DeepSeek is the free AI assistant from the Chinese lab behind the open-weight DeepSeek V3 and R1 models: strong reasoning, coding and math at a fraction of rival API prices, with the models themselves downloadable to run or fine-tune yourself. Chat is free on web and mobile; developers pay per token through the API.",
+    earning:"Build and sell low-cost AI chatbots and automation for small businesses on the DeepSeek API — its per-token pricing leaves far more margin than premium-model APIs.",
+    url:"https://www.deepseek.com", trending:true, popularity:89,
+    img:"images/tools/deepseek.jpg" },
+  /* 2026-12-07: Bolt.new — prompt-to-app builder by StackBlitz */
+  { id:"bolt-new", name:"Bolt.new", category:"AI Coding", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Bolt.new by StackBlitz turns a plain-English prompt into a working full-stack web app in the browser: it writes the code, installs packages, runs a live preview and deploys, with no local setup. Start free with daily tokens; paid plans add more tokens and private projects.",
+    earning:"Ship MVPs and landing-page apps for clients in days instead of weeks — prompt Bolt.new to a working prototype, polish it, and charge per delivered app.",
+    url:"https://bolt.new", trending:true, popularity:88,
+    img:"images/tools/bolt-new.jpg" },
+  /* 2026-12-07: Otter.ai — AI meeting notes and transcription */
+  { id:"otter-ai", name:"Otter.ai", category:"AI Voice", price:"Freemium", tier:"freemium", rating:4.5,
+    desc:"Otter.ai records, transcribes and summarises meetings in real time: Otter Notetaker joins Zoom, Google Meet and Microsoft Teams calls, identifies speakers, and produces searchable transcripts, summaries and action items you can share. The Basic plan is free with monthly transcription limits; Pro adds more minutes and advanced search.",
+    earning:"Offer meeting-notes services to consultants and agencies — run Otter.ai on client calls and deliver clean summaries, decisions and action lists after every meeting.",
+    url:"https://otter.ai", trending:false, popularity:80,
+    img:"images/tools/otter-ai.jpg" }
 ];
