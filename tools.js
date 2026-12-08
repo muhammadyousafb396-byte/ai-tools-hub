@@ -559,5 +559,11 @@ const TOOLS = [
     desc:"Otter.ai records, transcribes and summarises meetings in real time: Otter Notetaker joins Zoom, Google Meet and Microsoft Teams calls, identifies speakers, and produces searchable transcripts, summaries and action items you can share. The Basic plan is free with monthly transcription limits; Pro adds more minutes and advanced search.",
     earning:"Offer meeting-notes services to consultants and agencies — run Otter.ai on client calls and deliver clean summaries, decisions and action lists after every meeting.",
     url:"https://otter.ai", trending:false, popularity:80,
-    img:"images/tools/otter-ai.jpg" }
+    img:"images/tools/otter-ai.jpg" },
+  /* 2026-12-08: Featurebase — all your customer-facing tools in one place */
+  { id:"featurebase", name:"Featurebase", category:"AI Business", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Featurebase (#1 Product of the Day on Product Hunt, 7 Dec 2026) puts all your customer-facing tools in one place: help desk and live chat, feedback boards, help center and API docs, outbound messages and reporting in a single subscription. Its Fibi AI Agent resolves support conversations in chat and email for $0.49 per successful resolution — you pay nothing when it hands over to a human — while AI Copilot helps your team draft replies. The Free plan is $0 forever for one seat; Growth is $29 per seat/month billed yearly ($37 monthly), Professional $59 ($75 monthly), with a 10-day free trial and no credit card required.",
+    earning:"Sell AI support setups to SaaS startups — migrate a client's help desk and feedback boards into Featurebase, train Fibi on their help center, and charge a setup fee plus monthly management.",
+    url:"https://www.featurebase.app", trending:true, popularity:88,
+    img:"images/tools/featurebase.jpg" }
 ];
