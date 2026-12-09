@@ -565,5 +565,11 @@ const TOOLS = [
     desc:"Featurebase (#1 Product of the Day on Product Hunt, 7 Dec 2026) puts all your customer-facing tools in one place: help desk and live chat, feedback boards, help center and API docs, outbound messages and reporting in a single subscription. Its Fibi AI Agent resolves support conversations in chat and email for $0.49 per successful resolution — you pay nothing when it hands over to a human — while AI Copilot helps your team draft replies. The Free plan is $0 forever for one seat; Growth is $29 per seat/month billed yearly ($37 monthly), Professional $59 ($75 monthly), with a 10-day free trial and no credit card required.",
     earning:"Sell AI support setups to SaaS startups — migrate a client's help desk and feedback boards into Featurebase, train Fibi on their help center, and charge a setup fee plus monthly management.",
     url:"https://www.featurebase.app", trending:true, popularity:88,
-    img:"images/tools/featurebase.jpg" }
+    img:"images/tools/featurebase.jpg" },
+  /* 2026-12-09: Evals by Agnost AI — self-maintaining evals for AI agents */
+  { id:"agnost-ai-evals", name:"Evals by Agnost AI", category:"AI Coding", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Evals by Agnost AI (#1 Product of the Day on Product Hunt, 8 Dec 2026) gives your AI agents self-maintaining evals: connect OpenTelemetry once and Agnost judges every production conversation, groups silent failures into plain-English patterns, and turns the conversations behind each pattern into eval datasets. It suggests an evaluator for each pattern, runs experiments on a loop in isolated sandboxes, can gate pull requests in CI, and opens fixes as PRs for your team to review — with Slack and MCP access for Claude, Codex and Cursor. The Free plan covers 100,000 events and 10,000 eval runs a month with 30 days of history; Pro is $499/mo for 5,000,000 events and 500,000 eval runs, and every workspace starts with 14 days of Pro.",
+    earning:"Sell AI-agent reliability audits to startups shipping agents — set up Agnost evals on a client's production traces, surface their silent failures, and charge for the setup plus monthly monitoring.",
+    url:"https://agnost.ai/", trending:true, popularity:88,
+    img:"images/tools/agnost-ai-evals.jpg" }
 ];
