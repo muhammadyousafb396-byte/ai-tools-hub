@@ -571,5 +571,11 @@ const TOOLS = [
     desc:"Evals by Agnost AI (#1 Product of the Day on Product Hunt, 8 Dec 2026) gives your AI agents self-maintaining evals: connect OpenTelemetry once and Agnost judges every production conversation, groups silent failures into plain-English patterns, and turns the conversations behind each pattern into eval datasets. It suggests an evaluator for each pattern, runs experiments on a loop in isolated sandboxes, can gate pull requests in CI, and opens fixes as PRs for your team to review — with Slack and MCP access for Claude, Codex and Cursor. The Free plan covers 100,000 events and 10,000 eval runs a month with 30 days of history; Pro is $499/mo for 5,000,000 events and 500,000 eval runs, and every workspace starts with 14 days of Pro.",
     earning:"Sell AI-agent reliability audits to startups shipping agents — set up Agnost evals on a client's production traces, surface their silent failures, and charge for the setup plus monthly monitoring.",
     url:"https://agnost.ai/", trending:true, popularity:88,
-    img:"images/tools/agnost-ai-evals.jpg" }
+    img:"images/tools/agnost-ai-evals.jpg" },
+  /* 2026-12-10: Solid — autonomymaxxing your business */
+  { id:"solid", name:"Solid", category:"AI Business", price:"$20/mo", tier:"paid", rating:4.6,
+    desc:"Solid (#1 Product of the Day on Product Hunt, 9 Dec 2026) is an AI agent platform built for complex, long-running business work: give an agent a goal and it owns the job from start to finish, with its own computers, phones, accounts and spending budget. Its agents build apps, automate workflows and tackle work you lack the time or expertise for, setting up their own tools and accounts without prebuilt connectors, then check the result before reporting back. Plans start at $20/mo (Mini, with $20 in credits), then $40/mo Basic, $160/mo Pro with $180 in credits and $640/mo Max with $800 in credits; credits pay for AI usage, machines and agent purchases from one balance, with no additional platform fee.",
+    earning:"Sell autonomous business automation to founders and small teams — set up Solid agents to run a client's reporting, CRM updates, app builds and repeatable operations, and charge a setup fee plus monthly management.",
+    url:"https://solid.tech", trending:true, popularity:88,
+    img:"images/tools/solid.jpg" }
 ];
