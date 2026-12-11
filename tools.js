@@ -577,5 +577,11 @@ const TOOLS = [
     desc:"Solid (#1 Product of the Day on Product Hunt, 9 Dec 2026) is an AI agent platform built for complex, long-running business work: give an agent a goal and it owns the job from start to finish, with its own computers, phones, accounts and spending budget. Its agents build apps, automate workflows and tackle work you lack the time or expertise for, setting up their own tools and accounts without prebuilt connectors, then check the result before reporting back. Plans start at $20/mo (Mini, with $20 in credits), then $40/mo Basic, $160/mo Pro with $180 in credits and $640/mo Max with $800 in credits; credits pay for AI usage, machines and agent purchases from one balance, with no additional platform fee.",
     earning:"Sell autonomous business automation to founders and small teams — set up Solid agents to run a client's reporting, CRM updates, app builds and repeatable operations, and charge a setup fee plus monthly management.",
     url:"https://solid.tech", trending:true, popularity:88,
-    img:"images/tools/solid.jpg" }
+    img:"images/tools/solid.jpg" },
+  /* 2026-12-11: Kilo Desktop — run coding agents side by side in one window */
+  { id:"kilo-desktop", name:"Kilo Desktop", category:"AI Coding", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Kilo Desktop (#1 Product of the Day on Product Hunt, 10 Dec 2026) lets you run coding agents side by side in one window: parallel agent sessions work in isolated git worktrees while you steer them from a single desktop app for macOS, Windows and Linux, with notebooks the agent edits directly, a local model server, conda environment management and multi-folder workspaces. It is powered by the open-source Kilo engine with access to 500+ models at provider rates with no markup, your own API keys, or local models through Ollama and LM Studio. The app itself is free; you pay only for model usage, with optional Kilo Pass credit plans from $19/mo.",
+    earning:"Ship client software faster as a freelancer — run several Kilo agents in parallel on different features, take on more projects at once, and charge for finished apps instead of hours.",
+    url:"https://kilo.ai", trending:true, popularity:88,
+    img:"images/tools/kilo-desktop.jpg" }
 ];
