@@ -583,5 +583,11 @@ const TOOLS = [
     desc:"Kilo Desktop (#1 Product of the Day on Product Hunt, 10 Dec 2026) lets you run coding agents side by side in one window: parallel agent sessions work in isolated git worktrees while you steer them from a single desktop app for macOS, Windows and Linux, with notebooks the agent edits directly, a local model server, conda environment management and multi-folder workspaces. It is powered by the open-source Kilo engine with access to 500+ models at provider rates with no markup, your own API keys, or local models through Ollama and LM Studio. The app itself is free; you pay only for model usage, with optional Kilo Pass credit plans from $19/mo.",
     earning:"Ship client software faster as a freelancer — run several Kilo agents in parallel on different features, take on more projects at once, and charge for finished apps instead of hours.",
     url:"https://kilo.ai", trending:true, popularity:88,
-    img:"images/tools/kilo-desktop.jpg" }
+    img:"images/tools/kilo-desktop.jpg" },
+  /* 2026-12-12: Altertable — the agentic data platform */
+  { id:"altertable", name:"Altertable", category:"AI Business", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Altertable (leading Product Hunt on 11 Dec 2026) is an agentic data platform that puts your company data to work: connect databases, warehouses and buckets — or store data in its own lakehouse — and query across them with one federated SQL query, while its built-in agent Cousteau monitors metrics and investigates changes with evidence. Your team and your own AI agents share the same metric definitions and access rules through SQL, APIs and MCP, inside Slack, ChatGPT, Claude or your coding assistant. Start on the free Developer plan; storage and compute are billed separately, with AI tokens billed when you use AI.",
+    earning:"Sell AI data setups to startups and agencies — connect a client's product, billing and support data in Altertable, set up agent monitoring and dashboards, and charge a setup fee plus monthly management.",
+    url:"https://altertable.ai/", trending:true, popularity:88,
+    img:"images/tools/altertable.jpg" }
 ];
