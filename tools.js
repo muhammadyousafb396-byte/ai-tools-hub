@@ -589,5 +589,11 @@ const TOOLS = [
     desc:"Altertable (leading Product Hunt on 11 Dec 2026) is an agentic data platform that puts your company data to work: connect databases, warehouses and buckets — or store data in its own lakehouse — and query across them with one federated SQL query, while its built-in agent Cousteau monitors metrics and investigates changes with evidence. Your team and your own AI agents share the same metric definitions and access rules through SQL, APIs and MCP, inside Slack, ChatGPT, Claude or your coding assistant. Start on the free Developer plan; storage and compute are billed separately, with AI tokens billed when you use AI.",
     earning:"Sell AI data setups to startups and agencies — connect a client's product, billing and support data in Altertable, set up agent monitoring and dashboards, and charge a setup fee plus monthly management.",
     url:"https://altertable.ai/", trending:true, popularity:88,
-    img:"images/tools/altertable.jpg" }
+    img:"images/tools/altertable.jpg" },
+  /* 2026-12-13: Weaver — proactive AI agent for email and messages */
+  { id:"weaver", name:"Weaver", category:"AI Business", price:"Free", tier:"free", rating:4.6,
+    desc:"Weaver (#1 Product of the Day on Product Hunt, 12 Dec 2026) is a proactive AI agent for your email and calendar: it brings related emails together into the matters you are dealing with, shows what needs your attention first, turns requests into to-dos with due dates, and drafts replies from thread history for you to review. It works with Gmail, Google Workspace, Outlook.com and Microsoft 365, plus Google and Outlook calendars, with multiple accounts per provider, and it never sends an email or changes a calendar event until you approve it. Weaver is free during beta with every feature unlocked and no credit card needed; an iPhone app is listed as coming soon.",
+    earning:"Sell inbox-setup services to busy founders and consultants — connect their Gmail or Outlook to Weaver, set up approval-first follow-up workflows, and charge for the setup plus monthly inbox management.",
+    url:"https://weaver.app/", trending:true, popularity:88,
+    img:"images/tools/weaver.jpg" }
 ];
