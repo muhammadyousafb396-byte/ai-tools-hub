@@ -595,5 +595,10 @@ const TOOLS = [
     desc:"Weaver (#1 Product of the Day on Product Hunt, 12 Dec 2026) is a proactive AI agent for your email and calendar: it brings related emails together into the matters you are dealing with, shows what needs your attention first, turns requests into to-dos with due dates, and drafts replies from thread history for you to review. It works with Gmail, Google Workspace, Outlook.com and Microsoft 365, plus Google and Outlook calendars, with multiple accounts per provider, and it never sends an email or changes a calendar event until you approve it. Weaver is free during beta with every feature unlocked and no credit card needed; an iPhone app is listed as coming soon.",
     earning:"Sell inbox-setup services to busy founders and consultants — connect their Gmail or Outlook to Weaver, set up approval-first follow-up workflows, and charge for the setup plus monthly inbox management.",
     url:"https://weaver.app/", trending:true, popularity:88,
-    img:"images/tools/weaver.jpg" }
+    img:"images/tools/weaver.jpg" },
+  /* 2026-12-14: SoftSync — all-in-one AI CRM for growth */
+  { id:"softsync", name:"SoftSync", category:"AI Business", price:"$29/mo", tier:"paid", rating:4.6,
+    desc:"SoftSync (#1 Product of the Day on Product Hunt, 13 Dec 2026) is an all-in-one AI CRM for growing sales teams: customer records, pipelines, email sync and campaigns, meeting notes, reports, e-signature, a shared inbox and a website chat agent in one workspace, with an AI Assistant and Autopilot workflows keeping records up to date with no manual data entry. Claude and ChatGPT can run it over MCP, alongside API access and integrations. Pro is $29 per seat/month billed yearly ($39 monthly) with the full CRM, AI Assistant, Autopilot, API and MCP; Business is $59 yearly ($79 monthly) with more capacity and priority support; Enterprise is custom. A 14-day free trial needs no card.",
+    earning:"Sell AI CRM setups to founders and small sales teams — migrate a client's contacts and pipeline into SoftSync, set up Autopilot follow-ups and meeting notes, and charge a setup fee plus monthly management.",
+    url:"https://softsync.ai", trending:true, popularity:88 }
 ];
