@@ -600,5 +600,12 @@ const TOOLS = [
   { id:"softsync", name:"SoftSync", category:"AI Business", price:"$29/mo", tier:"paid", rating:4.6,
     desc:"SoftSync (#1 Product of the Day on Product Hunt, 13 Dec 2026) is an all-in-one AI CRM for growing sales teams: customer records, pipelines, email sync and campaigns, meeting notes, reports, e-signature, a shared inbox and a website chat agent in one workspace, with an AI Assistant and Autopilot workflows keeping records up to date with no manual data entry. Claude and ChatGPT can run it over MCP, alongside API access and integrations. Pro is $29 per seat/month billed yearly ($39 monthly) with the full CRM, AI Assistant, Autopilot, API and MCP; Business is $59 yearly ($79 monthly) with more capacity and priority support; Enterprise is custom. A 14-day free trial needs no card.",
     earning:"Sell AI CRM setups to founders and small sales teams — migrate a client's contacts and pipeline into SoftSync, set up Autopilot follow-ups and meeting notes, and charge a setup fee plus monthly management.",
-    url:"https://softsync.ai", trending:true, popularity:88 }
+    url:"https://softsync.ai", trending:true, popularity:88,
+    img:"images/tools/softsync.jpg" },
+  /* 2026-12-15: own.page 2.0 — paste one link, AI builds your bento link in bio */
+  { id:"own-page", name:"own.page 2.0", category:"AI Business", price:"$3/mo", tier:"paid", rating:4.6,
+    desc:"own.page 2.0 (#1 Product of the Day on Product Hunt, 14 Dec 2026, 373 points) turns one pasted link into a bento-style link-in-bio page: drop in your Instagram, Linktree or website and the AI reads it, suggests a few looks and builds your page in a minute or two — a grid of tiles you size yourself, not a list of buttons. It carries 50+ widgets: live follower counts, playable Spotify, Apple Music, SoundCloud, YouTube and Vimeo, galleries, bookings, email signup, contact form, QR codes and built-in analytics, and you can edit it in plain words by connecting it to ChatGPT or Claude. Creator is $3/mo billed yearly ($36/yr) with every theme and widget; Pro is $9/mo billed yearly ($12 monthly) for up to 5 pages and your own domain; Business is $19/mo billed yearly ($25 monthly). You build and preview before paying, with 7 days free when you go live.",
+    earning:"Sell link-in-bio page setups to creators, freelancers and small shops — build their own.page from their existing profiles, add booking, email signup and analytics tiles, and charge per setup plus monthly updates.",
+    url:"https://own.page/", trending:true, popularity:88,
+    img:"images/tools/own-page.jpg" }
 ];
