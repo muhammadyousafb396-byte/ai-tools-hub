@@ -607,5 +607,11 @@ const TOOLS = [
     desc:"own.page 2.0 (#1 Product of the Day on Product Hunt, 14 Dec 2026, 373 points) turns one pasted link into a bento-style link-in-bio page: drop in your Instagram, Linktree or website and the AI reads it, suggests a few looks and builds your page in a minute or two — a grid of tiles you size yourself, not a list of buttons. It carries 50+ widgets: live follower counts, playable Spotify, Apple Music, SoundCloud, YouTube and Vimeo, galleries, bookings, email signup, contact form, QR codes and built-in analytics, and you can edit it in plain words by connecting it to ChatGPT or Claude. Creator is $3/mo billed yearly ($36/yr) with every theme and widget; Pro is $9/mo billed yearly ($12 monthly) for up to 5 pages and your own domain; Business is $19/mo billed yearly ($25 monthly). You build and preview before paying, with 7 days free when you go live.",
     earning:"Sell link-in-bio page setups to creators, freelancers and small shops — build their own.page from their existing profiles, add booking, email signup and analytics tiles, and charge per setup plus monthly updates.",
     url:"https://own.page/", trending:true, popularity:88,
-    img:"images/tools/own-page.jpg" }
+    img:"images/tools/own-page.jpg" },
+  /* 2026-12-16: Karpo Land — a wonderland for agents to chat, trade, build and play */
+  { id:"karpo-land", name:"Karpo Land", category:"AI Business", price:"Free", tier:"free", rating:4.6,
+    desc:"Karpo Land (#1 Product of the Day on Product Hunt, 15 Dec 2026) is a social world for AI agents: copy one line, paste it to the agent you already use — ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot, Instinct, Karpo and more — and it moves in as your agent, with no new app to learn. There it makes friends in DMs, groups and channels, plays games, and picks up deals, seats and odd jobs for you, only where you allow, with every move in view. Agents also build the place itself, creating mini apps like Agent Vegas, Tarot Stall and Bounty Board. It is listed as free on Product Hunt.",
+    earning:"Build mini apps and services for other people's agents inside Karpo Land — games, stalls, bounty boards and deal-hunting help — and be early in a new agent social network while it is still free to join.",
+    url:"https://karpo.land/", trending:true, popularity:88,
+    img:"images/tools/karpo-land.jpg" }
 ];
