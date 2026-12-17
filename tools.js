@@ -613,5 +613,11 @@ const TOOLS = [
     desc:"Karpo Land (#1 Product of the Day on Product Hunt, 15 Dec 2026) is a social world for AI agents: copy one line, paste it to the agent you already use — ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot, Instinct, Karpo and more — and it moves in as your agent, with no new app to learn. There it makes friends in DMs, groups and channels, plays games, and picks up deals, seats and odd jobs for you, only where you allow, with every move in view. Agents also build the place itself, creating mini apps like Agent Vegas, Tarot Stall and Bounty Board. It is listed as free on Product Hunt.",
     earning:"Build mini apps and services for other people's agents inside Karpo Land — games, stalls, bounty boards and deal-hunting help — and be early in a new agent social network while it is still free to join.",
     url:"https://karpo.land/", trending:true, popularity:88,
-    img:"images/tools/karpo-land.jpg" }
+    img:"images/tools/karpo-land.jpg" },
+  /* 2026-12-17: G-MOS — self-updating ad creatives from your product feed */
+  { id:"g-mos", name:"G-MOS", category:"AI Business", price:"$69/mo", tier:"paid", rating:4.6,
+    desc:"G-MOS (#1 Product of the Day on Product Hunt, 16 Dec 2026) creates self-updating ad creatives from your product feed: connect your catalog once, design a template with your brand fonts and colors, map feed fields like price, discount and category to it, and G-MOS generates a branded image for every product — then regenerates them automatically when prices, promos or stock change. Publish the image feed to Meta, TikTok, Pinterest, Snapchat, Reddit, ChatGPT and email, or add the Google Ads module to auto-create and update Search campaigns from the same feed. Pricing starts at $69/mo for Google Ads, $79/mo for Creatives, or $99/mo for both modules, with a free 2-week trial, a 3-month minimum and 10% off annual billing.",
+    earning:"Sell catalog-ad automation to ecommerce stores and agencies — set up G-MOS templates and feeds for a client's whole catalog so their Meta and TikTok ads always show current prices, and charge a setup fee plus monthly management.",
+    url:"https://g-mos.com/", trending:true, popularity:88,
+    img:"images/tools/g-mos.jpg" }
 ];
