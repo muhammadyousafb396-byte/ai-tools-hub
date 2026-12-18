@@ -619,5 +619,11 @@ const TOOLS = [
     desc:"G-MOS (#1 Product of the Day on Product Hunt, 16 Dec 2026) creates self-updating ad creatives from your product feed: connect your catalog once, design a template with your brand fonts and colors, map feed fields like price, discount and category to it, and G-MOS generates a branded image for every product — then regenerates them automatically when prices, promos or stock change. Publish the image feed to Meta, TikTok, Pinterest, Snapchat, Reddit, ChatGPT and email, or add the Google Ads module to auto-create and update Search campaigns from the same feed. Pricing starts at $69/mo for Google Ads, $79/mo for Creatives, or $99/mo for both modules, with a free 2-week trial, a 3-month minimum and 10% off annual billing.",
     earning:"Sell catalog-ad automation to ecommerce stores and agencies — set up G-MOS templates and feeds for a client's whole catalog so their Meta and TikTok ads always show current prices, and charge a setup fee plus monthly management.",
     url:"https://g-mos.com/", trending:true, popularity:88,
-    img:"images/tools/g-mos.jpg" }
+    img:"images/tools/g-mos.jpg" },
+  /* 2026-12-18: LayerPx — from messy ideas to a plan tree for solo or team work */
+  { id:"layerpx", name:"LayerPx", category:"AI Business", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"LayerPx (#1 Product of the Day on Product Hunt, 17 Dec 2026, 501 upvotes) is a visual planner for people with too much in their head: paste notes or a ChatGPT answer, or just say it out loud, and it builds a tree of goals, branches and next steps that shows the whole plan at a glance. Work the same plan as a tree, a list or a board, keep personal branches private, share others with your team by link with live cursors, and lock sensitive cards with a PIN. Connect LayerPx via MCP to plan straight from ChatGPT, and start on the free forever plan.",
+    earning:"Sell AI planning setups to founders, creators and small teams — turn a client's messy notes and ChatGPT threads into a LayerPx plan tree with shared branches, and charge for the setup plus monthly plan reviews.",
+    url:"https://layerpx.com/", trending:true, popularity:88,
+    img:"images/tools/layerpx.jpg" }
 ];
