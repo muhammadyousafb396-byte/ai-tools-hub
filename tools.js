@@ -625,5 +625,11 @@ const TOOLS = [
     desc:"LayerPx (#1 Product of the Day on Product Hunt, 17 Dec 2026, 501 upvotes) is a visual planner for people with too much in their head: paste notes or a ChatGPT answer, or just say it out loud, and it builds a tree of goals, branches and next steps that shows the whole plan at a glance. Work the same plan as a tree, a list or a board, keep personal branches private, share others with your team by link with live cursors, and lock sensitive cards with a PIN. Connect LayerPx via MCP to plan straight from ChatGPT, and start on the free forever plan.",
     earning:"Sell AI planning setups to founders, creators and small teams — turn a client's messy notes and ChatGPT threads into a LayerPx plan tree with shared branches, and charge for the setup plus monthly plan reviews.",
     url:"https://layerpx.com/", trending:true, popularity:88,
-    img:"images/tools/layerpx.jpg" }
+    img:"images/tools/layerpx.jpg" },
+  /* 2026-12-19: Revolte 2.0 — your always-on software factory */
+  { id:"revolte", name:"Revolte 2.0", category:"AI Coding", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"Revolte 2.0 (#1 Product of the Day on Product Hunt, 18 Dec 2026, 334 points) is an always-on AI software factory: long-running agents run engineering workflows end to end — migrations, test automation, security remediation and incident response — as governed workflows with approval gates, and you approve what ships, with a named engineer signing off on every change. Pricing is per repo: a free plan ($0, up to 3 users and 35 AI credits a month, no credit card to start), Starter $20 per repo/month billed annually ($25 monthly), Growth $199 billed annually ($249 monthly), and custom Enterprise with BYOC or on-premises deployment.",
+    earning:"Sell AI software-delivery setups to startups and dev teams — connect a client's repo to Revolte, set up governed workflows for tests, security fixes and upgrades with approval gates, and charge a setup fee plus monthly management.",
+    url:"https://revolte.ai/", trending:true, popularity:88,
+    img:"images/tools/revolte.jpg" }
 ];
