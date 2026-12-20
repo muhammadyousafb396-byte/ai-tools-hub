@@ -631,5 +631,11 @@ const TOOLS = [
     desc:"Revolte 2.0 (#1 Product of the Day on Product Hunt, 18 Dec 2026, 334 points) is an always-on AI software factory: long-running agents run engineering workflows end to end — migrations, test automation, security remediation and incident response — as governed workflows with approval gates, and you approve what ships, with a named engineer signing off on every change. Pricing is per repo: a free plan ($0, up to 3 users and 35 AI credits a month, no credit card to start), Starter $20 per repo/month billed annually ($25 monthly), Growth $199 billed annually ($249 monthly), and custom Enterprise with BYOC or on-premises deployment.",
     earning:"Sell AI software-delivery setups to startups and dev teams — connect a client's repo to Revolte, set up governed workflows for tests, security fixes and upgrades with approval gates, and charge a setup fee plus monthly management.",
     url:"https://revolte.ai/", trending:true, popularity:88,
-    img:"images/tools/revolte.jpg" }
+    img:"images/tools/revolte.jpg" },
+  /* 2026-12-20: Botato — bring your AI agent to the meeting */
+  { id:"botato", name:"Botato", category:"AI Business", price:"$10/mo", tier:"freemium", rating:4.6,
+    desc:"Botato (#2 Product of the Day on Product Hunt, 19 Dec 2026) brings the AI agent you already use into your Google Meet and Microsoft Teams calls, with Zoom coming soon: send it a meeting link, then ask it out loud or with @name and it answers in the chat, out loud in a voice you pick, or with charts on its screen share — using its own tools and memory. It works with Hermes, OpenClaw, Fo, Pally, Grok Bot and Town, transcribes and translates live in any language, and after the call your agent has the notes, decisions, action items and full transcript. Your first 3 meetings are free with no card needed; after that it is $10 a month or $99 a year, including API, MCP and webhooks.",
+    earning:"Sell AI meeting-agent setups to founders, consultants and small teams — connect a client's existing agent through Botato so it answers questions and delivers action items in their Meet and Teams calls, and charge a setup fee plus monthly management.",
+    url:"https://bota.to/", trending:true, popularity:88,
+    img:"images/tools/botato.jpg" }
 ];
