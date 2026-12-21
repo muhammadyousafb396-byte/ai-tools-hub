@@ -637,5 +637,11 @@ const TOOLS = [
     desc:"Botato (#2 Product of the Day on Product Hunt, 19 Dec 2026) brings the AI agent you already use into your Google Meet and Microsoft Teams calls, with Zoom coming soon: send it a meeting link, then ask it out loud or with @name and it answers in the chat, out loud in a voice you pick, or with charts on its screen share — using its own tools and memory. It works with Hermes, OpenClaw, Fo, Pally, Grok Bot and Town, transcribes and translates live in any language, and after the call your agent has the notes, decisions, action items and full transcript. Your first 3 meetings are free with no card needed; after that it is $10 a month or $99 a year, including API, MCP and webhooks.",
     earning:"Sell AI meeting-agent setups to founders, consultants and small teams — connect a client's existing agent through Botato so it answers questions and delivers action items in their Meet and Teams calls, and charge a setup fee plus monthly management.",
     url:"https://bota.to/", trending:true, popularity:88,
-    img:"images/tools/botato.jpg" }
+    img:"images/tools/botato.jpg" },
+  /* 2026-12-21: ZizkaDB — open-source compliance database for AI agents */
+  { id:"zizkadb", name:"ZizkaDB", category:"AI Coding", price:"Freemium", tier:"freemium", rating:4.6,
+    desc:"ZizkaDB (#1 Product of the Day on Product Hunt, 20 Dec 2026) is an open-source compliance database for AI agents in regulated industries: every agent decision is stored linked to its cause, checksummed with SHA-256 and hash-chained to the agent's previous event, so an auditor can check no record was changed. It supports EU AI Act, DORA and GDPR record-keeping, with session replay, behaviour-change reports, erasure with verifiable tombstones and export with checksums, through Python and TypeScript SDKs, an MCP server and REST. Self-hosting the AGPL-3.0 core is free for one agent on your own servers; managed cloud plans start at €29/mo (Pro, 3 agents, 500,000 events a month) and €69/mo (Team, 10 agents, 1.5 million events), with Enterprise VPC deployments by contract.",
+    earning:"Sell AI-agent compliance setups to startups and regulated businesses — self-host or connect ZizkaDB so a client's agents keep tamper-evident audit trails for EU AI Act, DORA and GDPR, and charge a setup fee plus monthly management.",
+    url:"https://db.zizka.ai/", trending:true, popularity:88,
+    img:"images/tools/zizkadb.jpg" }
 ];
