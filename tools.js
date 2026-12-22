@@ -643,5 +643,11 @@ const TOOLS = [
     desc:"ZizkaDB (#1 Product of the Day on Product Hunt, 20 Dec 2026) is an open-source compliance database for AI agents in regulated industries: every agent decision is stored linked to its cause, checksummed with SHA-256 and hash-chained to the agent's previous event, so an auditor can check no record was changed. It supports EU AI Act, DORA and GDPR record-keeping, with session replay, behaviour-change reports, erasure with verifiable tombstones and export with checksums, through Python and TypeScript SDKs, an MCP server and REST. Self-hosting the AGPL-3.0 core is free for one agent on your own servers; managed cloud plans start at €29/mo (Pro, 3 agents, 500,000 events a month) and €69/mo (Team, 10 agents, 1.5 million events), with Enterprise VPC deployments by contract.",
     earning:"Sell AI-agent compliance setups to startups and regulated businesses — self-host or connect ZizkaDB so a client's agents keep tamper-evident audit trails for EU AI Act, DORA and GDPR, and charge a setup fee plus monthly management.",
     url:"https://db.zizka.ai/", trending:true, popularity:88,
-    img:"images/tools/zizkadb.jpg" }
+    img:"images/tools/zizkadb.jpg" },
+  /* 2026-12-22: Snap by Brila — build a website from a single video of your business */
+  { id:"snap-by-brila", name:"Snap by Brila", category:"AI Business", price:"Free", tier:"free", rating:4.6,
+    desc:"Snap by Brila (launched on Product Hunt on 18 Dec 2026, finishing #5 for the day with 238 points) builds a one-page website from a single phone video of your business: film your shop, studio or café and say what you do, your hours and how to reach you, and OpenAI's GPT-6.3 Astra watches and listens, then builds the page in your own words. Shaky footage is fine — photos from the video are upscaled and retouched, with blur and noise removed and lines straightened — and you can change anything by saying it out loud. Your site goes live free on brila.ai as a fast static page that Google, ChatGPT and other AI search can crawl and index, and the whole site can be downloaded as a single HTML file with its photos baked in.",
+    earning:"Sell one-page websites to local shops, cafés, salons and studios that have no website — film a two-minute tour with the owner, build their Snap page free, then charge for the setup, photos, hours and contact details plus monthly updates.",
+    url:"https://snap.brila.ai/", trending:true, popularity:88,
+    img:"images/tools/snap-by-brila.jpg" }
 ];
