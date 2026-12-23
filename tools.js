@@ -649,5 +649,11 @@ const TOOLS = [
     desc:"Snap by Brila (launched on Product Hunt on 18 Dec 2026, finishing #5 for the day with 238 points) builds a one-page website from a single phone video of your business: film your shop, studio or café and say what you do, your hours and how to reach you, and OpenAI's GPT-6.3 Astra watches and listens, then builds the page in your own words. Shaky footage is fine — photos from the video are upscaled and retouched, with blur and noise removed and lines straightened — and you can change anything by saying it out loud. Your site goes live free on brila.ai as a fast static page that Google, ChatGPT and other AI search can crawl and index, and the whole site can be downloaded as a single HTML file with its photos baked in.",
     earning:"Sell one-page websites to local shops, cafés, salons and studios that have no website — film a two-minute tour with the owner, build their Snap page free, then charge for the setup, photos, hours and contact details plus monthly updates.",
     url:"https://snap.brila.ai/", trending:true, popularity:88,
-    img:"images/tools/snap-by-brila.jpg" }
+    img:"images/tools/snap-by-brila.jpg" },
+  /* 2026-12-23: Shop Honestly — honest social reviews right where you shop */
+  { id:"shop-honestly", name:"Shop Honestly", category:"AI Business", price:"Free", tier:"free", rating:4.6,
+    desc:"Shop Honestly (#1 Product of the Day on Product Hunt, 22 Dec 2026, 264 points) is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube and Instagram directly onto the product page where you shop, so you do not have to spend an hour digging through threads and videos or trust a star rating without knowing who is behind it. It labels ads, sponsored content and AI-generated posts so genuine opinions stand out, works on any online shop including Amazon in 19 languages, and answers questions about the reviews that matter most to you in real owners' own words — completely free to add to Chrome.",
+    earning:"Sell honest product-research help to shoppers, resellers and small stores — use Shop Honestly to check what Reddit, TikTok and YouTube really say before a client stocks or buys a product, and charge for a short buy-or-skip report per product.",
+    url:"https://shop.usehonestly.com/", trending:true, popularity:88,
+    img:"images/tools/shop-honestly.jpg" }
 ];
