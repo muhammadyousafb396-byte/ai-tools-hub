@@ -685,5 +685,11 @@ const TOOLS = [
     desc:"T3 Code v0.1.18 (#2 on Product Hunt, 27 Dec 2026, 196 points in the evening standings — #1 that day was Product Hunt Wrapped, not an AI tool) runs all your coding agents from one open source app: Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, GitHub Copilot and other agents you already use, driven from one desktop, web and native iOS/Android interface, with isolated git worktrees and inline diffs per thread and a path from diff to pull request. It is free and MIT open source and resells no tokens — you bring your own agent subscriptions or API keys and pay those providers directly, with no extra quota caps from T3 Code. T3 Connect remote access is free for up to 3 host machines per account, and you can try it without installing via npx t3@latest.",
     earning:"Sell multi-agent coding setups to freelancers and small dev teams — install T3 Code, connect a client's Claude Code, Codex and Copilot accounts so they can run and review agents from desktop and phone, and charge a setup fee plus monthly support.",
     url:"https://t3.codes/", trending:true, popularity:88,
-    img:"images/tools/t3-code.jpg" }
+    img:"images/tools/t3-code.jpg" },
+  /* 2026-12-29: Mistral 5 — open-weight Nano/Flash previews */
+  { id:"mistral-5", name:"Mistral 5", category:"AI Coding", price:"Freemium", tier:"freemium", rating:4.7,
+    desc:"Mistral 5 Nano and Flash (#2 on Product Hunt, 23 Dec 2026, 232 points) are open-weight preview models built with NVIDIA for agentic and coding workloads, announced 17 Dec 2026: Nano is 95B parameters (7B active) and Flash is 422B (24B active), both with a 1M-token context window and text-plus-image input. Preview API pricing is $0.105 input / $0.30 output per million tokens for Nano and $0.21 / $0.60 for Flash; the weights are downloadable under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license, free for most users except model hosters and very large companies), and paid Mistral Vibe users can try them today.",
+    earning:"Build low-cost coding agents and client chatbots on the Mistral 5 API, or self-host the open weights for businesses that want private AI — the per-token price leaves strong margin against premium-model APIs.",
+    url:"https://mistral.ai/news/mistral-5/", trending:true, popularity:90,
+    img:"images/tools/mistral-5.jpg" }
 ];
