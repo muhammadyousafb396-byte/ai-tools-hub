@@ -691,5 +691,11 @@ const TOOLS = [
     desc:"Mistral 5 Nano and Flash (#2 on Product Hunt, 23 Dec 2026, 232 points) are open-weight preview models built with NVIDIA for agentic and coding workloads, announced 17 Dec 2026: Nano is 95B parameters (7B active) and Flash is 422B (24B active), both with a 1M-token context window and text-plus-image input. Preview API pricing is $0.105 input / $0.30 output per million tokens for Nano and $0.21 / $0.60 for Flash; the weights are downloadable under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license, free for most users except model hosters and very large companies), and paid Mistral Vibe users can try them today.",
     earning:"Build low-cost coding agents and client chatbots on the Mistral 5 API, or self-host the open weights for businesses that want private AI — the per-token price leaves strong margin against premium-model APIs.",
     url:"https://mistral.ai/news/mistral-5/", trending:true, popularity:90,
-    img:"images/tools/mistral-5.jpg" }
+    img:"images/tools/mistral-5.jpg" },
+  /* 2026-12-30: NVIDIA NOCA — secure open-source computer-use agent */
+  { id:"nvidia-noca", name:"NVIDIA Open Computer Agent (NOCA)", category:"AI Coding", price:"Free", tier:"free", rating:4.6,
+    desc:"NVIDIA Open Computer Agent (NOCA, #4 on Product Hunt on 29 Dec 2026 with 143 points in the evening standings) is NVIDIA-Labs' free, Apache-2.0 open-source toolkit for running AI computer-use agents safely: the agent works on an isolated target desktop, browser and terminal inside a sandbox, while five deterministic security controls enforced outside the model decide which actions are allowed, keeping API keys and credentials on the host. First released 16 Dec 2026, with v0.0.2 on 23 Dec 2026, it is an experimental research toolkit with a CLI — there is no paid or hosted edition, so you bring your own model endpoint and target machine or VM and pay only for that model usage and compute.",
+    earning:"Sell secure computer-agent setups to businesses that want desktop and browser automation without handing an AI their real machine — install NOCA on an isolated VM, connect the client's model, set the allowed actions, and charge a setup fee plus monthly monitoring.",
+    url:"https://docs.nvidia.com/noca/docs/overview", trending:true, popularity:88,
+    img:"images/tools/nvidia-noca.jpg" }
 ];
