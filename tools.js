@@ -697,5 +697,11 @@ const TOOLS = [
     desc:"NVIDIA Open Computer Agent (NOCA, #4 on Product Hunt on 29 Dec 2026 with 143 points in the evening standings) is NVIDIA-Labs' free, Apache-2.0 open-source toolkit for running AI computer-use agents safely: the agent works on an isolated target desktop, browser and terminal inside a sandbox, while five deterministic security controls enforced outside the model decide which actions are allowed, keeping API keys and credentials on the host. First released 16 Dec 2026, with v0.0.2 on 23 Dec 2026, it is an experimental research toolkit with a CLI — there is no paid or hosted edition, so you bring your own model endpoint and target machine or VM and pay only for that model usage and compute.",
     earning:"Sell secure computer-agent setups to businesses that want desktop and browser automation without handing an AI their real machine — install NOCA on an isolated VM, connect the client's model, set the allowed actions, and charge a setup fee plus monthly monitoring.",
     url:"https://docs.nvidia.com/noca/docs/overview", trending:true, popularity:88,
-    img:"images/tools/nvidia-noca.jpg" }
+    img:"images/tools/nvidia-noca.jpg" },
+  /* 2026-12-31: Bloodmotion — free open-source HTML-to-video renderer for AI agents */
+  { id:"bloodmotion", name:"Bloodmotion", category:"AI Video", price:"Free", tier:"free", rating:4.6,
+    desc:"Bloodmotion (#3 on Product Hunt, 30 Dec 2026, 149 points in the evening standings) is a free, Apache-2.0 open-source renderer that turns HTML, CSS, SVG, canvas, WebGL and GSAP animations into MP4, WebM, MOV or GIF video with sound from the command line — with its own HTML and CSS engine, so no Chrome, Puppeteer or GPU is needed. It ships a skill file so Claude Code, Codex or Cursor can write the page, review stills and render the whole film, and after an edit it redraws only the frames that changed. Runs on Linux, macOS on Apple silicon and Windows; commercial use is allowed under the Apache-2.0 licence.",
+    earning:"Sell programmatic promo, explainer and social videos to brands and creators — let a coding agent write the animated page, render it free with Bloodmotion, and charge per video or for a monthly batch of variants.",
+    url:"https://github.com/bikinmotion/bloodmotion", trending:true, popularity:88,
+    img:"images/tools/bloodmotion.jpg" }
 ];
