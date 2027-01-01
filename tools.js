@@ -703,5 +703,11 @@ const TOOLS = [
     desc:"Bloodmotion (#3 on Product Hunt, 30 Dec 2026, 149 points in the evening standings) is a free, Apache-2.0 open-source renderer that turns HTML, CSS, SVG, canvas, WebGL and GSAP animations into MP4, WebM, MOV or GIF video with sound from the command line — with its own HTML and CSS engine, so no Chrome, Puppeteer or GPU is needed. It ships a skill file so Claude Code, Codex or Cursor can write the page, review stills and render the whole film, and after an edit it redraws only the frames that changed. Runs on Linux, macOS on Apple silicon and Windows; commercial use is allowed under the Apache-2.0 licence.",
     earning:"Sell programmatic promo, explainer and social videos to brands and creators — let a coding agent write the animated page, render it free with Bloodmotion, and charge per video or for a monthly batch of variants.",
     url:"https://github.com/bikinmotion/bloodmotion", trending:true, popularity:88,
-    img:"images/tools/bloodmotion.jpg" }
+    img:"images/tools/bloodmotion.jpg" },
+  /* 2027-01-01: Unsloth Creative Studio — free local AI image/video/audio app */
+  { id:"unsloth-creative-studio", name:"Unsloth Creative Studio", category:"AI Video", price:"Free", tier:"free", rating:4.7,
+    desc:"Unsloth Creative Studio (released 30 Dec 2026, trending on Product Hunt 31 Dec 2026) is a free, open-source workspace inside the Unsloth Desktop app (Windows, Mac and Linux, still in beta) that makes images, video with sound, speech, voice copies, music and transcripts with AI models running on your own computer — no subscription and no per-generation charge for local models, and it works offline once models are downloaded. It includes image models like FLUX.3 and Qwen-Image-2.1, video models like MiniMax-H3 and LTX-2.5, circle-to-edit image changes, background removal, song splitting into vocals/drums/bass, and OpenAI-compatible API endpoints. Each model carries its own licence terms, so check the model you download before commercial use; optional cloud models can charge per clip.",
+    earning:"Produce faceless YouTube videos, thumbnails, voiceovers and background music locally for free, then sell video packages to creators and local businesses without paying per-generation credits.",
+    url:"https://unsloth.ai/creative", trending:true, popularity:90,
+    img:"images/tools/unsloth-creative-studio.jpg" }
 ];
