@@ -709,5 +709,11 @@ const TOOLS = [
     desc:"Unsloth Creative Studio (released 30 Dec 2026, trending on Product Hunt 31 Dec 2026) is a free, open-source workspace inside the Unsloth Desktop app (Windows, Mac and Linux, still in beta) that makes images, video with sound, speech, voice copies, music and transcripts with AI models running on your own computer — no subscription and no per-generation charge for local models, and it works offline once models are downloaded. It includes image models like FLUX.3 and Qwen-Image-2.1, video models like MiniMax-H3 and LTX-2.5, circle-to-edit image changes, background removal, song splitting into vocals/drums/bass, and OpenAI-compatible API endpoints. Each model carries its own licence terms, so check the model you download before commercial use; optional cloud models can charge per clip.",
     earning:"Produce faceless YouTube videos, thumbnails, voiceovers and background music locally for free, then sell video packages to creators and local businesses without paying per-generation credits.",
     url:"https://unsloth.ai/creative", trending:true, popularity:90,
-    img:"images/tools/unsloth-creative-studio.jpg" }
+    img:"images/tools/unsloth-creative-studio.jpg" },
+  /* 2027-01-02: Skope — free design-taste library for AI coding agents */
+  { id:"skope", name:"Skope", category:"AI Coding", price:"Free", tier:"free", rating:4.6,
+    desc:"Skope (#1 Product of the Day on Product Hunt, 1 Jan 2027, 220 votes) is a free, human-curated library of real design work that AI coding agents can search before they build, so interfaces stop looking generic. It collects websites, app screens, UI interactions, launch videos, posters and icons — every piece human-approved, credited to its maker and linked to the original. Agents connect through a read-only MCP server at skope.fyi/mcp and it works with Claude Code, Codex and Cursor; browsing is free with no account, and no paid pricing has been published.",
+    earning:"Sell better-looking AI-built websites and apps to clients — connect Skope to your coding agent so it studies real design references first, then charge premium rates for polished landing pages and dashboards.",
+    url:"https://skope.fyi/", trending:true, popularity:88,
+    img:"images/tools/skope.jpg" }
 ];
